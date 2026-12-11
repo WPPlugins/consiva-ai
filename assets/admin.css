@@ -1,0 +1,486 @@
+/* Consiva.ai admin screen. */
+.consiva-consent .consiva-consent-sub {
+	font-size: 14px;
+	max-width: 720px;
+}
+
+.consiva-consent .consiva-consent-connect {
+	max-width: 720px;
+}
+
+.consiva-consent .consiva-consent-block {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 4px 20px 8px;
+	margin: 16px 0;
+}
+
+.consiva-consent .consiva-consent-block h2 {
+	font-size: 15px;
+}
+
+.consiva-consent .consiva-consent-block ul {
+	list-style: disc;
+	padding-inline-start: 20px;
+}
+
+.consiva-consent .consiva-consent-authorise label {
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-no-connect summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.consiva-consent .consiva-consent-connection {
+	max-width: 720px;
+	margin: 16px 0;
+}
+
+.consiva-consent .consiva-consent-connection th {
+	width: 180px;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-bad {
+	color: #b32d2e;
+}
+
+/* Scan progress (§5.4). */
+.consiva-consent .consiva-consent-scan {
+	max-width: 720px;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 4px 20px 12px;
+	margin: 16px 0 24px;
+}
+
+.consiva-consent .consiva-consent-scan-status {
+	font-size: 14px;
+	line-height: 1.8;
+}
+
+.consiva-consent .consiva-consent-tick::before {
+	content: "\2713\00a0";
+	color: #00a32a;
+}
+
+.consiva-consent .consiva-consent-tick + .consiva-consent-tick::before {
+	content: "\00b7\00a0\2713\00a0";
+}
+
+.consiva-consent .consiva-consent-spin::before {
+	content: "";
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin-inline-end: 6px;
+	border: 2px solid #c3c4c7;
+	border-top-color: #2271b1;
+	border-radius: 50%;
+	vertical-align: -1px;
+	animation: consiva-consent-spin 0.9s linear infinite;
+}
+
+@keyframes consiva-consent-spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.consiva-consent .consiva-consent-spin::before {
+		animation: none;
+	}
+}
+
+.consiva-consent .consiva-consent-scan-bar {
+	width: 100%;
+	height: 8px;
+}
+
+.consiva-consent .consiva-consent-scan-list {
+	margin: 0 0 8px;
+}
+
+.consiva-consent .consiva-consent-scan-list li {
+	margin: 0 0 4px;
+}
+
+.consiva-consent .consiva-consent-tech {
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-class {
+	display: inline-block;
+	padding: 0 6px;
+	border-radius: 3px;
+	font-size: 12px;
+	line-height: 1.7;
+	background: #f0f0f1;
+}
+
+.consiva-consent .consiva-consent-class-necessary { background: #edfaef; color: #00450c; }
+.consiva-consent .consiva-consent-class-preferences { background: #f0f6fc; color: #0a4b78; }
+.consiva-consent .consiva-consent-class-statistics { background: #fcf9e8; color: #614200; }
+.consiva-consent .consiva-consent-class-marketing { background: #fcf0f1; color: #8a2424; }
+
+.consiva-consent .consiva-consent-count {
+	color: #646970;
+}
+
+.consiva-consent .consiva-consent-unclassified {
+	border-inline-start: 4px solid #dba617;
+	background: #fcf9e8;
+	padding: 8px 12px;
+	margin: 12px 0;
+}
+
+.consiva-consent .consiva-consent-unclassified-head {
+	font-size: 14px;
+	font-weight: 600;
+	margin: 0 0 6px;
+}
+
+.consiva-consent .consiva-consent-unclassified ul {
+	margin: 0;
+}
+
+.consiva-consent .consiva-consent-note {
+	display: block;
+	color: #646970;
+}
+
+.consiva-consent .consiva-consent-coverage {
+	border-top: 1px solid #dcdcde;
+	margin-top: 12px;
+}
+
+.consiva-consent .consiva-consent-coverage h3,
+.consiva-consent .consiva-consent-scan-findings h3 {
+	font-size: 13px;
+	margin: 12px 0 6px;
+}
+
+/* Recommended setup (§5.5). */
+.consiva-consent .consiva-consent-summary {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.consiva-consent .consiva-consent-summary th,
+.consiva-consent .consiva-consent-summary td {
+	text-align: start;
+	vertical-align: top;
+	padding: 8px 12px 8px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.consiva-consent .consiva-consent-summary th {
+	width: 170px;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-inline-list {
+	margin: 0;
+}
+
+.consiva-consent .consiva-consent-inline-list li {
+	display: inline-block;
+	margin: 0 12px 4px 0;
+}
+
+.consiva-consent .consiva-consent-notice-preview {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 10px 14px;
+	background: #f6f7f7;
+	max-width: 620px;
+}
+
+.consiva-consent .consiva-consent-confirm {
+	border-inline-start: 4px solid #dba617;
+}
+
+.consiva-consent .consiva-consent-muted {
+	color: #646970;
+}
+
+.consiva-consent .consiva-consent-activate {
+	margin: 16px 0;
+}
+
+.consiva-consent .consiva-consent-customise {
+	max-width: 900px;
+	margin: 8px 0 24px;
+}
+
+.consiva-consent .consiva-consent-customise summary {
+	cursor: pointer;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+/* Verification (§6.4). */
+.consiva-consent .consiva-consent-verify {
+	max-width: 720px;
+}
+
+.consiva-consent .consiva-consent-conflict {
+	border-inline-start: 4px solid #d63638;
+	background: #fcf0f1;
+	padding: 4px 14px 8px;
+	margin: 12px 0;
+}
+
+.consiva-consent .consiva-consent-conflict-head {
+	font-size: 14px;
+}
+
+.consiva-consent .consiva-consent-state-bad {
+	color: #8a2424;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-conflict details {
+	margin: 6px 0;
+}
+
+.consiva-consent .consiva-consent-conflict summary,
+.consiva-consent .consiva-consent-boundary summary {
+	cursor: pointer;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-verified li {
+	margin: 0 0 4px;
+}
+
+.consiva-consent .consiva-consent-boundary {
+	margin-top: 12px;
+}
+
+.consiva-consent .consiva-consent-boundary table {
+	margin-top: 8px;
+}
+
+/* Readiness (WP-F04) and recommendations. */
+.consiva-consent .consiva-consent-readiness,
+.consiva-consent .consiva-consent-recs {
+	max-width: 720px;
+}
+
+.consiva-consent .consiva-consent-score-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px 20px;
+	align-items: center;
+	padding-top: 12px;
+}
+
+.consiva-consent .consiva-consent-score-row h2 {
+	margin: 0 0 4px;
+}
+
+.consiva-consent .consiva-consent-score-row p {
+	margin: 0;
+}
+
+.consiva-consent .consiva-consent-score {
+	flex-shrink: 0;
+	font-variant-numeric: tabular-nums;
+	color: #0a4b78;
+}
+
+.consiva-consent .consiva-consent-score-num {
+	font-size: 44px;
+	font-weight: 700;
+	line-height: 1;
+}
+
+.consiva-consent .consiva-consent-score-max {
+	font-size: 16px;
+	color: #646970;
+}
+
+.consiva-consent .consiva-consent-movers li {
+	margin: 0 0 8px;
+}
+
+.consiva-consent .consiva-consent-points {
+	color: #00701a;
+	font-weight: 600;
+	margin-inline-start: 6px;
+}
+
+.consiva-consent .consiva-consent-factors {
+	margin: 8px 0 12px;
+}
+
+.consiva-consent .consiva-consent-factors summary {
+	cursor: pointer;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-factor-pts {
+	white-space: nowrap;
+	text-align: end;
+	font-variant-numeric: tabular-nums;
+	width: 70px;
+}
+
+.consiva-consent .consiva-consent-short {
+	color: #8a2424;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-rec {
+	border-top: 1px solid #f0f0f1;
+	padding: 4px 0 8px;
+}
+
+.consiva-consent .consiva-consent-rec p {
+	margin: 6px 0;
+}
+
+.consiva-consent .consiva-consent-impact {
+	display: inline-block;
+	margin-inline-start: 6px;
+	padding: 0 6px;
+	border-radius: 3px;
+	font-size: 12px;
+	line-height: 1.7;
+}
+
+.consiva-consent .consiva-consent-impact-high { background: #fcf0f1; color: #8a2424; }
+.consiva-consent .consiva-consent-impact-medium { background: #fcf9e8; color: #614200; }
+.consiva-consent .consiva-consent-impact-low { background: #f0f0f1; color: #3c434a; }
+
+/* Consent records and evidence (WP-F09, WP-F11). */
+.consiva-consent .consiva-consent-evidence {
+	max-width: 720px;
+}
+
+.consiva-consent .consiva-consent-first {
+	border-inline-start: 4px solid #00a32a;
+	background: #edfaef;
+	padding: 4px 14px 8px;
+	margin: 12px 0;
+}
+
+.consiva-consent .consiva-consent-waiting {
+	border-inline-start: 4px solid #72aee6;
+	background: #f0f6fc;
+	padding: 4px 14px 10px;
+	margin: 12px 0;
+}
+
+.consiva-consent .consiva-consent-first details summary {
+	cursor: pointer;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-records td {
+	vertical-align: top;
+}
+
+.consiva-consent .consiva-consent-test {
+	display: inline-block;
+	margin-inline-start: 6px;
+	padding: 0 6px;
+	border-radius: 3px;
+	font-size: 11px;
+	line-height: 1.7;
+	font-weight: 600;
+	text-transform: uppercase;
+	background: #f0f0f1;
+	color: #3c434a;
+}
+
+.consiva-consent .consiva-consent-export-form select {
+	vertical-align: middle;
+}
+
+.consiva-consent .consiva-consent-job {
+	margin: 8px 0 12px;
+}
+
+/* Form and checkout consent (§7, §10). */
+.consiva-consent .consiva-consent-forms {
+	margin: 8px 0 14px;
+}
+
+.consiva-consent .consiva-consent-forms legend {
+	margin-bottom: 4px;
+}
+
+/* Forms list (one row per form). */
+.consiva-consent .consiva-consent-forms-table {
+	margin: 8px 0 12px;
+}
+
+.consiva-consent .consiva-consent-forms-table td {
+	vertical-align: middle;
+}
+
+.consiva-consent .consiva-consent-forms-table .regular-text {
+	width: 100%;
+	min-width: 12em;
+}
+
+.consiva-consent .consiva-consent-new {
+	display: inline-block;
+	margin-inline-start: 6px;
+	padding: 0 6px;
+	border-radius: 2px;
+	background: #f0f6fc;
+	color: #0a4b78;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-form-search {
+	float: none;
+	margin: 0 0 8px;
+}
+
+@media screen and (max-width: 782px) {
+	.consiva-consent .consiva-consent-forms-table thead {
+		display: none;
+	}
+
+	.consiva-consent .consiva-consent-forms-table tr,
+	.consiva-consent .consiva-consent-forms-table td {
+		display: block;
+		width: auto;
+	}
+}
+
+/* Diagnostics (WP-F16). */
+.consiva-consent .consiva-consent-diagnostics {
+	max-width: 900px;
+	margin: 32px 0 16px;
+}
+
+.consiva-consent .consiva-consent-diagnostics summary {
+	cursor: pointer;
+	color: #2271b1;
+	font-weight: 600;
+}
+
+.consiva-consent .consiva-consent-diagnostics textarea {
+	font-size: 12px;
+}
+
+/* Inline links are underlined, so they are not told apart by colour alone (WCAG 1.4.1). */
+.wrap.consiva-consent td a:not(.button),
+.wrap.consiva-consent p a:not(.button),
+.wrap.consiva-consent li a:not(.button) {
+	text-decoration: underline;
+}
